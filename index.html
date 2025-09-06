@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ministério Profético Avivar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; text-align: center; }
+    header { background: #4b0082; padding: 20px; color: white; }
+    header img { height: 80px; }
+    section { padding: 40px 20px; }
+    h2 { color: #4b0082; }
+    .links a { display: block; margin: 10px auto; padding: 15px; background: #4b0082; color: white; text-decoration: none; width: 250px; border-radius: 10px; transition: 0.3s; }
+    .links a:hover { background: #360061; }
+    .pix-box { margin-top: 20px; }
+    .pix-box img { width: 200px; border: 2px solid #4b0082; border-radius: 10px; cursor: pointer; }
+    .pix-box p { margin-top: 10px; font-weight: bold; }
+    .buttons { margin-top: 15px; display: flex; justify-content: center; gap: 15px; }
+    .buttons button { padding: 10px 15px; background: #4b0082; color: white; border: none; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+    .buttons button:hover { background: #360061; }
+    footer { background: #eee; padding: 15px; margin-top: 40px; }
+    /* Modal */
+    .modal { display: none; position: fixed; z-index: 10; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); justify-content: center; align-items: center; }
+    .modal img { max-width: 90%; max-height: 90%; border-radius: 10px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="assets/logo.png" alt="Logo Ministério Profético Avivar">
+    <h1>Ministério Profético Avivar</h1>
+  </header>
+
+  <section class="links">
+    <h2>Nossas Redes</h2>
+    <a href="https://instagram.com/ministerioprofeticoavivar" target="_blank">📸 Instagram</a>
+    <a href="https://wa.me/556993657335" target="_blank">📱 WhatsApp Pastora Queila</a>
+    <a href="https://wa.me/556993488845" target="_blank">📱 WhatsApp Pastor Vanderson</a>
+  </section>
+
+  <section class="pix">
+    <h2>Contribua</h2>
+    <div class="pix-box">
+      <img src="assets/pix_qrcode.jpg" alt="QR Code Pix" onclick="openModal()">
+      <p>Chave Pix: <br> iministerioprofeticoavivar@gmail.com</p>
+      <div class="buttons">
+        <button onclick="copyPix()">📋 Copiar Chave</button>
+        <button onclick="openModal()">🔍 Ampliar QR Code</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ministério Profético Avivar - Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="pixModal" onclick="closeModal()">
+    <img src="assets/pix_qrcode.jpg" alt="QR Code Pix Ampliado">
+  </div>
+
+  <script>
+    function copyPix() {
+      navigator.clipboard.writeText("iministerioprofeticoavivar@gmail.com");
+      alert("Chave Pix copiada!");
+    }
+    function openModal() {
+      document.getElementById("pixModal").style.display = "flex";
+    }
+    function closeModal() {
+      document.getElementById("pixModal").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
